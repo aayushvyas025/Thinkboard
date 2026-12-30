@@ -8,15 +8,16 @@ import {
   deleteNote,
 } from "#controller/notes/notes.controller";
 
-const { FETCH_NOTES, FETCH_NOTE_BY_ID, CREATE_NOTE, UPDATE_NOTE, DELETE_NOTE } =
-  apiRoutes;
+const { NOTES, GET_ID } = apiRoutes;
+
+const NOTE_ID = NOTES + GET_ID;
 
 const router = express.Router();
 
-router.get(FETCH_NOTES, fetchNotes);
-router.get(FETCH_NOTE_BY_ID, fetchNoteById);
-router.post(CREATE_NOTE, createNote);
-router.put(UPDATE_NOTE, updateNote);
-router.delete(DELETE_NOTE, deleteNote);
+router.get(NOTES, fetchNotes);
+router.get(NOTE_ID, fetchNoteById);
+router.post(NOTES, createNote);
+router.put(NOTE_ID, updateNote);
+router.delete(NOTE_ID, deleteNote);
 
 export default router;

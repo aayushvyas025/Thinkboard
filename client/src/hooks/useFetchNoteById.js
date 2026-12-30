@@ -6,7 +6,7 @@ function useFetchNoteById() {
   async function fetchNoteById(id) {
     setLoading(true);
     try {
-      const { data } = await API.get(`/notes/fetch/${id}`);
+      const { data } = await API.get(`/notes/${id}`);
       return {
         success: true,
         noteById: data.note,

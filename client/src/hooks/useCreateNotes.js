@@ -7,7 +7,7 @@ function useCreateNotes() {
   async function createNotes({ title, description }) {
     setIsLoading(true);
     try {
-      const { data } = await API.post(`/notes/create`, {
+      const { data } = await API.post(`/notes`, {
         title,
         description,
       });

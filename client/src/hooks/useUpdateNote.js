@@ -8,7 +8,7 @@ function useUpdateNote() {
   async function updateNote(id, note) {
     setSaving(true);
     try {
-      await API.put(`/notes/update/${id}`, note);
+      await API.put(`/notes/${id}`, note);
       return { success: true, message: `Note updated successfully` };
     } catch (error) {
       console.error(`Error, while updating note ${error.message}`);

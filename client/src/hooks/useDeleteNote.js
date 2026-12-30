@@ -7,7 +7,7 @@ function useDeleteNote() {
   async function deleteNote(id) {
     setIsLoading(true);
     try {
-      await API.delete(`notes/delete/${id}`);
+      await API.delete(`notes/${id}`);
       return { success: true, message: `Note deleted successfully` };
     } catch (error) {
       console.error(`Error, while deleting note ${error.message}`);

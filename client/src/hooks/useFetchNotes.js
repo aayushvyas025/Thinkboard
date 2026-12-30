@@ -7,7 +7,7 @@ function useFetchNotes() {
   async function fetchNotes() {
     setLoading(true);
     try {
-      const { data } = await API.get(`/notes/fetch`);
+      const { data } = await API.get(`/notes`);
       setRateLimited(false);
       return {
         success: true,
